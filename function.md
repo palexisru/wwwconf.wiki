@@ -1,6 +1,6 @@
 Функционал описывается через систему обозначений https://github.com/palexisru/Tunnel_modeler/wiki
 
-[[Варианты использования|function/actions]]
+[[Варианты использования|function actions]]
 
 Сайт системы моделирования http://tunnelsmn.online/uscm.php
 

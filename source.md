@@ -17,7 +17,7 @@ sendmail.cpp
 colornick.cpp  
 activitylog.cpp
 
-Исходники dbtool
+## Исходники dbtool
 
 error.cpp  
 dbaseutils.cpp  

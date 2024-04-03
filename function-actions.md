@@ -44,7 +44,7 @@
 - [[выход|user logout]] из режима авторизованного пользователя
 - отправка и получение [[приватных сообщений|user message]]
 - [[изменение|user profile edit]] своего [[профиля|user profile]]
-
+- получение [[ответов|message answer]] на свои [[сообщения|message]] или [[ответы|message answer]] по электронной почте, указанной в [[профиле|user profile]]
 ### модератор:
 - [[модерация}message moderate]], [[редактирование|message edit]], [[удаление|message delete]] любых [[сообщений|message]] и [[ответов|message answer]]
 - [[сворачивание|message list collapse]] [[ветки сообщений|message list]]

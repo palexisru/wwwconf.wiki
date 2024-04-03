@@ -18,7 +18,7 @@
 - [[настройки вывода|message list option]] [[списка сообщений|message list]]
 *  - сортировка
 *  - фильтры
-* *  - фильтр по [[тематике|message class]] [[сообщения|message]]
+* *  - [[фильтр|message list filter]] по [[тематике|message class]] [[сообщения|message]]
 *  - сбросить +
 - [[просмотр|message view]] выбранного [[сообщения|message]] с публикацией [[ответа|message answer]]
 - просмотр [[списка пользователей|user list]]

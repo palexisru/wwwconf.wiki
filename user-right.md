@@ -10,7 +10,7 @@
 *  CREATE_MESSAGE - [[создание|message create]] [сообщений|message]]
 *  CREATE_MESSAGE_THREAD - [[свёртывание ветвей|function actions]] [[ответов|message answer]]
 *  ALLOW_HTML - использование HTML в [[сообщении|message]]
-*  PROFILE_MODIFY - [[изменение|profile edit]] [[профиля|user profile]] [[пользователей|user]]
+*  PROFILE_MODIFY - [[изменение|user profile edit]] [[профиля|user profile]] [[пользователей|user]]
 *  PROFILE_CREATE - создание [[профиля|user profile]] [[пользователей|user]]
 *  ROLL_MESSAGE - 
 *  UNROLL_MESSAGE - 

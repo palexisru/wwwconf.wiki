@@ -10,8 +10,8 @@
 *  CREATE_MESSAGE - [[создание|message create]] [сообщений|message]]
 *  CREATE_MESSAGE_THREAD - [[создание|message create]] головных [[сообщений|message]]
 *  ALLOW_HTML - использование HTML в [[сообщении|message]]
-*  PROFILE_MODIFY - [[изменение|profile edit]] [[профиля|profile]]
-*  PROFILE_CREATE - создание [[профиля|profile]]
+*  PROFILE_MODIFY - [[изменение|profile edit]] [[профиля|user profile]] [[пользователей|user]]
+*  PROFILE_CREATE - создание [[профиля|user profile]] [[пользователей|user]]
 *  ROLL_MESSAGE - 
 *  UNROLL_MESSAGE - 
 *  POST_GLOBAL_ANNOUNCE - добавление анонса, выводимого перед списком сообщений

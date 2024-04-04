@@ -1,18 +1,18 @@
 ## Права пользователей
 
-Назначаются администратором. Описывают [[функционал|function actions]], доступный пользователю.
+Назначаются администратором. Описывают [[функционал|function actions]], доступный [[пользователю|user]].
 
-*  SUPERUSER
-*  VIEW_MESSAGE
-*  MODIFY_MESSAGE
-*  CLOSE_MESSAGE
-*  OPEN_MESSAGE
-*  CREATE_MESSAGE
-*  CREATE_MESSAGE_THREAD
-*  ALLOW_HTML
-*  PROFILE_MODIFY
-*  PROFILE_CREATE
-*  ROLL_MESSAGE
-*  UNROLL_MESSAGE
-*  POST_GLOBAL_ANNOUNCE
-*  ALT_DISPLAY_NAME
+*  SUPERUSER - администратор
+*  VIEW_MESSAGE - [[просмотр|message view]] [[сообщений|message]]
+*  MODIFY_MESSAGE - [[изменение|message edit]] [[сообщений|message]]
+*  CLOSE_MESSAGE - [[закрытие ответов|message close]] на [[сообщение|message]]
+*  OPEN_MESSAGE - [[просмотр|message view]] тела [[сообщения|message]]
+*  CREATE_MESSAGE - [[создание|message create]] [сообщений|message]]
+*  CREATE_MESSAGE_THREAD - [[создание|message create]] головных [[сообщений|message]]
+*  ALLOW_HTML - использование HTML в [[сообщении|message]]
+*  PROFILE_MODIFY - [[изменение|profile edit]] [[профиля|profile]]
+*  PROFILE_CREATE - создание [[профиля|profile]]
+*  ROLL_MESSAGE - 
+*  UNROLL_MESSAGE - 
+*  POST_GLOBAL_ANNOUNCE - добавление анонса, выводимого перед списком сообщений
+*  ALT_DISPLAY_NAME - вывод настроенного имени

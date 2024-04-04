@@ -3,3 +3,5 @@
 Имеет и может [[изменить|user profile edit]] [[профиль|user profile]] пользователя.
 
 Используется при [[создании|message create]] [[сообщений|message]] и [[ответов на сообщения|message answer]].
+
+[[Права|user right]] пользователя назначаются [[администратором|function actions]].

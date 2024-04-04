@@ -1,16 +1,16 @@
 ## Перечень классов
 
 ### CAltNamesParser 
-[[colornick.h|source colornick]]
+[[colornick.h|source class caltnameparser]]
 
 ### DB_Base
-[[dbase.h|source dbase]]
+[[dbase.h|source class db_base]]
 
 ### CFreeDBFile
-[[freedb.h|source freedb]]
+[[freedb.h|source class cfreedbfile]]
 
 ### CUserLogin
-[[logins.h|source logins]]
+[[logins.h|source class cuserlogin]]
 
 ### CProfiles
-[[profiles.h|source profiles]]
+[[profiles.h|source class cprofiles]]

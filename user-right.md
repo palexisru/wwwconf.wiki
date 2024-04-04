@@ -7,7 +7,7 @@
 *  MODIFY_MESSAGE - [[изменение|message edit]] [[сообщений|message]]
 *  CLOSE_MESSAGE - [[закрытие ответов|message close]] на [[сообщение|message]]
 *  OPEN_MESSAGE - [[просмотр|message view]] тела [[сообщения|message]]
-*  CREATE_MESSAGE - [[создание|message create]] [сообщений|message]]
+*  CREATE_MESSAGE - [[создание|message create]] [[сообщений|message]]
 *  CREATE_MESSAGE_THREAD - [[свёртывание ветвей|function actions]] [[ответов|message answer]]
 *  ALLOW_HTML - использование HTML в [[сообщении|message]]
 *  PROFILE_MODIFY - [[изменение|user profile edit]] [[профиля|user profile]] [[пользователей|user]]

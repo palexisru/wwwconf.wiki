@@ -24,7 +24,7 @@
 - просмотр [[списка пользователей|user list]]
 - [[просмотр|user profile view]] [[профиля|user profile]] [[пользователя|user]]
 - [[поиск|search]]
-*  - поиск
+*  - [[поиск|search search]]
 *  - [[статистика|search stat]]
 *  - [[ники/хосты|search host]]
 *  - [[графики|search graph]]
